@@ -1189,6 +1189,30 @@ ul {
   gap: 20px;
 }
 
+.resume-single {
+  display: block;
+}
+
+.resume-card-full {
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+.resume-card-full .resume-cta {
+  flex-shrink: 0;
+  padding: 12px 22px;
+  border-radius: 12px;
+  background: var(--ink);
+  color: #fff;
+  transition: background 0.2s var(--ease);
+}
+
+.resume-card-full:hover .resume-cta {
+  background: var(--accent);
+}
+
 .resume-card {
   background: var(--surface);
   border: 1px solid var(--line);
@@ -1545,6 +1569,12 @@ body:has(dialog[open]) {
   .exp-card,
   .case-card {
     padding: 22px 20px;
+  }
+
+  .resume-card-full {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
   }
 
   .reader-body {
