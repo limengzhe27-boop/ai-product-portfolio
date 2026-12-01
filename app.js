@@ -34,9 +34,9 @@
 
   const expBulletsMap = {
     '原初之境 · XGEN Labs': [
-      '新产品探索与原型验证：根据产品负责人提出的方向，先后通过 Vibe Coding 搭建 AI 互动影游与平行人生（虚拟手机）可运行原型，验证视频分支衔接及角色行动与存档连续性，沉淀产品规则与验收用例。',
-      'Pisco 玩家端与运营后台：作为产品团队成员与研发、算法、运营协作推进 Pisco，推动单角色前端交接，交付覆盖内测资格绑定、好友邀请释放名额与作品审核退回重提的玩家端及运营后台原型。',
-      'Agent 对话、记忆与质量评测：参与单/双 Agent 剧情对话方案对比、跨轮分层记忆规则及 18 段多轮对话评测方案制定；整理 Tipsy 一周 1,373 条去重反馈并推动制作 17 档历史套餐消耗计算器。'
+      '新体验探索：前期按产品负责人方向，通过 Vibe Coding 搭建 AI 互动影游与平行人生虚拟手机原型，验证玩家选完分支后的播放衔接及角色从约见到实际到场的连续性（虚拟手机可作为 Pisco 后续玩法储备）。',
+      'Pisco 玩家端与内测后台：后期作为产品团队成员推动单角色创建、发布、角色库与历史续聊前端交接，设计官网申请与好友邀请双入口资格分配规则，交付玩家端与运营后台内测原型。',
+      'Pisco 对话、评测与竞品研究：参与单/双 Agent 对话、跨轮记忆与 18 段多轮评测方案设计；整理 Tipsy 一周 1,373 条去重反馈并推动制作 17 档历史套餐计算器，比较同预算可聊轮数与玩家每百轮支出。'
     ],
     '欢乐互娱 · 质量管理中心': [
       '从 0 到 1 规划企业级多模型 Agent 平台，将模型、企业知识、长期记忆、Skill 与 MCP 工具纳入统一创建与评测流程，平台已由团队部署内网并支持飞书登录。',
@@ -263,6 +263,53 @@
         <h3>04 · 交付与验证</h3>
         <ul class="reader-list">${c.outcomes.map((o) => `<li>${o}</li>`).join('')}</ul>
       </div>
+
+      ${
+        c.evidence
+          ? `
+        <div class="reader-sec">
+          <h3>05 · 一线判例与双端核对证据</h3>
+          ${
+            c.evidence.evalExample
+              ? `
+            <div class="evidence-card">
+              <div class="evidence-head">
+                <strong>${c.evidence.evalExample.title}</strong>
+                <span>${c.evidence.evalExample.badge}</span>
+              </div>
+              <p class="evidence-prompt">${c.evidence.evalExample.prompt}</p>
+              <div class="evidence-compare">
+                <div><b>回复 A</b><p>${c.evidence.evalExample.replyA}</p></div>
+                <div class="is-good"><b>回复 B</b><p>${c.evidence.evalExample.replyB}</p></div>
+              </div>
+              <p class="evidence-verdict"><b>判分依据：</b>${c.evidence.evalExample.verdict}</p>
+            </div>
+          `
+              : ''
+          }
+          ${
+            c.evidence.opsTable
+              ? `
+            <div class="evidence-card" style="margin-top:12px">
+              <div class="evidence-head"><strong>${c.evidence.opsTable.title}</strong></div>
+              <div class="evidence-table-wrap">
+                <table class="evidence-table">
+                  <thead><tr><th>原型核对项</th><th>通过好友邀请领取前</th><th>领取成功后</th></tr></thead>
+                  <tbody>
+                    ${c.evidence.opsTable.rows
+                      .map((r) => `<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td></tr>`)
+                      .join('')}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          `
+              : ''
+          }
+        </div>
+      `
+          : ''
+      }
 
       <div class="reader-truth">
         <strong>真实性与范围说明：</strong>${c.truth}
