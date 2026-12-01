@@ -356,8 +356,8 @@ window.PORTFOLIO_DATA = {
       period: '2026.09 — 至今',
       company: '原初之境 · XGEN Labs',
       role: 'AI 产品实习生',
-      focus: 'Pisco 角色互动（主推）· 前期探索：互动影游、平行人生',
-      desc: '作为产品团队成员推动 Pisco 玩家端前端交接，交付双入口内测原型，并参与角色对话、跨轮记忆、评测方案设计与 Tipsy 竞品定价研究；前期按产品负责人方向通过 Vibe Coding 探索互动影游与虚拟手机平行人生体验。',
+      focus: 'Pisco · AI 互动影游 · 平行人生',
+      desc: '推动 Pisco 玩家端前端交接并交付双入口内测原型，参与角色对话、跨轮记忆、评测方案设计与 Tipsy 竞品定价研究；同时通过 Vibe Coding 搭建 AI 互动影游与虚拟手机平行人生原型。',
       relatedCases: ['pisco', 'video', 'life']
     },
     {
