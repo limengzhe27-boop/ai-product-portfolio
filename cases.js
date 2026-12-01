@@ -12,7 +12,7 @@ window.PORTFOLIO_DATA = {
     github: 'https://github.com/limengzhe27-boop',
     gitee: 'https://gitee.com/ztmslmz',
     summary:
-      '软件工程背景，擅长把不确定的模型能力转化为可编辑、可验证、有边界的产品系统。在原初之境设计互动影游与多角色体验，在欢乐互娱从零规划企业 Agent 平台与海外营销工作台，在腾讯 PCG 负责多模态创作 SaaS 从 0 到 1 规划与研发交接。'
+      '软件工程背景，在原初之境 Pisco 推动玩家端前端交接与内测运营后台原型，并参与角色对话、跨轮记忆与评测方案设计；此前在欢乐互娱规划企业 Agent 平台，在腾讯 PCG 负责多模态创作 SaaS。'
   },
 
   perspectives: {
@@ -35,7 +35,7 @@ window.PORTFOLIO_DATA = {
       code: 'XGEN / RP',
       company: '原初之境',
       companyFull: '原初之境 · XGEN Labs',
-      role: '产品实习生',
+      role: 'AI 产品实习生',
       period: '2026.09 — 至今',
       stage: '前端交接 + 双端原型',
       stageType: 'proto',
@@ -174,7 +174,7 @@ window.PORTFOLIO_DATA = {
       code: 'XGEN / IV',
       company: '原初之境',
       companyFull: '原初之境 · XGEN Labs',
-      role: '产品实习生',
+      role: 'AI 产品实习生',
       period: '2026.09 — 至今',
       stage: '原型验证',
       stageType: 'proto',
@@ -212,7 +212,7 @@ window.PORTFOLIO_DATA = {
       code: 'XGEN / PL',
       company: '原初之境',
       companyFull: '原初之境 · XGEN Labs',
-      role: '产品实习生',
+      role: 'AI 产品实习生',
       period: '2026.09 — 至今',
       stage: '原型验证',
       stageType: 'proto',
@@ -355,9 +355,9 @@ window.PORTFOLIO_DATA = {
     {
       period: '2026.09 — 至今',
       company: '原初之境 · XGEN Labs',
-      role: '产品实习生',
-      focus: '互动影游 · 虚拟手机人生 · Pisco 角色扮演',
-      desc: '与产品负责人协作探索视频模型驱动的互动内容与多角色体验。负责创作/游玩流程设计、双端内测运营原型交接、旧存档复测验收，以及 Tipsy 1,373 条社区反馈与 17 档套餐费用测算。',
+      role: 'AI 产品实习生',
+      focus: 'Pisco 角色互动（主推）· 前期探索：互动影游、平行人生',
+      desc: '作为产品团队成员推动 Pisco 玩家端前端交接，交付双入口内测原型，并参与角色对话、跨轮记忆、评测方案设计与 Tipsy 竞品定价研究；前期按产品负责人方向通过 Vibe Coding 探索互动影游与虚拟手机平行人生体验。',
       relatedCases: ['pisco', 'video', 'life']
     },
     {
