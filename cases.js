@@ -44,27 +44,27 @@ window.PORTFOLIO_DATA = {
       title: 'Pisco｜AI 角色互动、剧情对话与内测运营',
       kicker: 'AI Roleplay · Frontend, Ops, Agent & Eval',
       summary:
-        '作为产品团队成员推动单角色前端交接并交付双入口内测原型；参与单/双 Agent 剧情对话、跨轮记忆与 18 段多轮评测方案设计，并开展 Tipsy 玩家反馈与套餐购买力研究。',
-      tags: ['单角色前端交接', '双入口内测后台', '单/双 Agent 对照', '18 段用例规划'],
+        '推动面向海外玩家的 AI 角色扮演产品 Pisco 单角色前端交接，与运营、研发走通内测邀请码与邮件闭环并协同财务推进支付审核；调研 Tipsy 海外商业化机制，参与单/双 Agent 剧情对话、跨轮记忆与 18 段多轮评测方案设计。',
+      tags: ['单角色前端交接', '内测邀请码闭环', '单/双 Agent 方案', 'Agent Eval 方案'],
       metrics: [
-        { value: '推动前端交接', label: '单角色创建、发布与历史续聊' },
-        { value: '双端原型验证', label: '玩家资格领取与后台名额释放' },
-        { value: '18 段用例规划', label: '6 角色 × 3 场景多轮评测方案' }
+        { value: '前端交接', label: '单角色创建、发布与历史续聊' },
+        { value: '内测全链路', label: '邀请邮件 · 账号绑定 · 名额释放' },
+        { value: '18 段方案', label: '人工盲评 + LLM-as-a-Judge 规划' }
       ],
       problem:
-        '内测招募中官网申请与好友邀请并存，容易导致同一账号占用两个名额或后台无法解释名额变化；对话侧则面临回复机械、忽略玩家拒绝、长对话遗忘等问题，且竞品玩家反馈遗忘后付费重试体验不佳。',
+        '内测招募中官网申请与好友邀请并存，容易导致同一账号占用双份名额或后台无法核对状态；剧情对话侧则面临回复机械、忽略玩家拒绝、长对话遗忘等问题，亟需可比较的架构方案与评测标准。',
       decision:
-        '内测侧按账号绑定资格，好友领取成功后释放原平台预留名额；对话侧比较单 Agent（一次主要生成兼顾表达与进度）与双 Agent（剧情判断与角色回复两次请求分离）的质量、等待与成本取舍；记忆侧采用近期原文 + 关系摘要常驻 + 历史条目按需加载 + 后台周期整理（四类有效记忆正文预算合计 1,200 tokens）；评测侧让人评盲测与机评沿用同一量表，分别报告对话质量与剧情目标达成。',
+        '内测侧按账号绑定资格并设计邀请邮件，好友领取后自动释放原平台预留名额；对话侧对比单 Agent（一次主要生成）与双 Agent（剧情判断与角色回复拆为两次请求）在误推进、表达质量、延迟与成本上的取舍；记忆侧采用近期原文 + 关系摘要常驻 + 历史条目按需加载 + 后台周期整理；评测侧让人工盲评与 LLM-as-a-Judge 沿用同一量表，分别评估对话质量与剧情目标达成。',
       actions: [
-        '玩家端交接与内测后台：推动单角色创建、发布与历史续聊前端交接；针对官网申请与好友邀请双入口按账号绑定资格并实现好友领取后释放平台预留名额，在双端原型中核对资格状态、问卷换版回查旧答卷及作品退回修改重提。',
-        '单/双 Agent 对话取舍：参与比较单 Agent（一次主要生成）与双 Agent（剧情与角色两次业务请求）；以“玩家拒绝散步、愿意留在咖啡馆聊摄影”为例，要求两案都尊重拒绝并自然续接，评估拆分带来的质量、延迟与调用成本差异。',
-        '跨轮记忆规则：参与设计近期对话保留原文、关系摘要常驻、历史条目按需加载与后台周期整理机制（四类有效记忆正文预算合计 1,200 tokens）；区分临时例外（“今天想试一次加冰”）与持续更正（“以后都不加冰”），已履行约定移出待办。',
-        '多轮对话评测与竞品研究：参与制定 6 角色 × 3 类场景 = 18 段用例（每段含 2 个相邻节点，暂定 16 轮，计划 288 轮）评测方案；另整理 Tipsy 一周 1,373 条去重社区反馈并推动制作 17 档历史套餐计算器，比较同一预算可聊轮数与玩家每百轮支出。'
+        '玩家端交付与内测邀请码闭环：推动单角色创建、发布、角色库与历史续聊前端交付研发；与运营、研发对齐官网申请与好友邀请双入口，设计邀请邮件、账号级资格绑定与预留名额释放规则，交付双端原型核对状态。',
+        '海外竞品商业化调研与支付协同：调研海外头部 AI 角色扮演竞品（如 Tipsy）的订阅分层、积分消耗与付费转化机制，为 Pisco 商业化提供竞品参考；同时协同财务与运营推进支付模块注册与审核等上线前置事项。',
+        '单/双 Agent 对话与跨轮记忆方案设计：参与比较单次生成与双请求方案在延迟、成本与防误推进上的权衡；参与设计长期偏好变更与当次例外的更新规则，避免后续对话反复提及已失效信息。',
+        'Agent Eval 多轮评测方案设计：参与制定按 6 角色 × 3 场景规划的 18 段多轮用例评测方案，覆盖相邻剧情节点间的推进、跳过与续接，统一人工盲评与 LLM-as-a-Judge 判分口径。'
       ],
       outcomes: [
-        '推动单角色玩家端前端交接，交付玩家端与运营后台内测原型并核对双端状态。',
-        '参与形成单/双 Agent 对话、跨轮记忆及多轮评测方案文档（18 段为首版用例规划）。',
-        '形成同预算可聊轮数与玩家每百轮支出竞品计算器，支撑付费权益与重试体验评审。'
+        '推动单角色玩家端前端交接，与运营、研发共同走通内测邀请码与邮件闭环并交付双端原型。',
+        '输出海外头部竞品（Tipsy）商业化拆解参考，并协同财务推进支付模块注册与审核。',
+        '参与形成单/双 Agent 对话、跨轮记忆及首版 18 段 Agent Eval 评测方案文档。'
       ],
       evidence: {
         evalExample: {
@@ -85,7 +85,7 @@ window.PORTFOLIO_DATA = {
         }
       },
       truth:
-        '推动单角色前端交接，内测流程为双端原型验证；单/双 Agent 对话、记忆与 18 段评测当前为方案设计与用例规划阶段，尚未宣称评测全部跑完或某架构胜出；Tipsy 1,373 条反馈与 17 档套餐为玩家视角竞品研究，不代表 Pisco 成本或收入。'
+        '推动单角色前端交接并走通内测邀请码与邮件闭环；单/双 Agent 对话、跨轮记忆与 18 段评测明确为方案设计与用例规划阶段，不宣称评测全部跑完；Tipsy 商业化调研为竞品参考，不代表 Pisco 最终定价。'
     },
     {
       id: 'agent-platform',
@@ -327,27 +327,27 @@ window.PORTFOLIO_DATA = {
   principles: [
     {
       index: '01',
-      title: '边界先于生成',
-      en: 'Boundary before Generation',
-      desc: '把「模型提议」「用户采纳」「系统落库」拆成独立状态。角色说的话不等于世界已发生，AI 生成的草稿不等于已发布配置。'
+      title: '先定义体验与状态边界',
+      en: 'Product Sense & Boundaries',
+      desc: '把「模型生成」「用户确认（Human-in-the-Loop）」「系统落库」拆成独立状态。角色口头承诺不等于世界已发生，AI 生成的配置草稿不等于已发布上线。'
     },
     {
       index: '02',
-      title: 'Harness 与资源复用',
-      en: 'Context, Tools & Harness',
-      desc: '从单点 Prompt 走向平台化治理：统一编排多模型路由、企业知识溯源、受控 MCP 工具授权与可版本化 Skill，让能力跨业务复用。'
+      title: 'Context Engineering 与平台复用',
+      en: 'Context, Memory & MCP',
+      desc: '超越单点 Prompt：统筹上下文分层、跨轮记忆更新、Multi-Agent 职责拆分、受控 MCP 工具授权与可版本化 Skills，让 AI 能力真正可治理、可复用。'
     },
     {
       index: '03',
-      title: '可观测验收',
-      en: 'Observable Verification',
-      desc: '用旧存档复测、异常样例归因、四维模型评测和每百轮成本测算替代主观感觉，让体验问题可复现、方案取舍有依据。'
+      title: '用 Agent Eval 做取舍',
+      en: 'Eval-Driven Trade-offs',
+      desc: '用四维模型评测（质量/速度/成本/稳定性）、人工盲评+LLM-as-a-Judge 与真实异常样例替代主观体感，让模型选型和架构取舍有客观依据。'
     },
     {
       index: '04',
-      title: '原型即交接语言',
+      title: 'AI-Native 原型对齐研发',
       en: 'Prototype as Spec',
-      desc: '善用 Claude Code / Codex 进行 Vibe Coding，推动 PRD 与代码同仓；复杂状态机和交互逻辑先跑成可运行原型，再与研发对齐合并。'
+      desc: '懂代码与接口但不止于实现，善用 Vibe Coding 与 PRD 代码同仓，把复杂状态机和交互逻辑先跑成可试玩原型，显著降低跨职能沟通与返工成本。'
     }
   ],
 
@@ -356,8 +356,8 @@ window.PORTFOLIO_DATA = {
       period: '2026.09 — 至今',
       company: '原初之境 · XGEN Labs',
       role: 'AI 产品实习生',
-      focus: 'Pisco · AI 互动影游 · 平行人生',
-      desc: '推动 Pisco 玩家端前端交接并交付双入口内测原型，参与角色对话、跨轮记忆、评测方案设计与 Tipsy 竞品定价研究；同时通过 Vibe Coding 搭建 AI 互动影游与虚拟手机平行人生原型。',
+      focus: 'Pisco 海外角色扮演 · 互动影游 · 平行人生',
+      desc: '推动面向海外玩家的 Pisco 单角色前端交接并走通内测邀请码闭环，协同财务推进支付审核、拆解 Tipsy 海外商业化机制，参与单/双 Agent 对话、跨轮记忆与评测方案设计。',
       relatedCases: ['pisco', 'video', 'life']
     },
     {
@@ -365,7 +365,7 @@ window.PORTFOLIO_DATA = {
       company: '欢乐互娱 · 质量管理中心',
       role: 'AI 产品经理实习生',
       focus: '企业 Agent 平台 · 海外营销 AI · 多语言问卷重构',
-      desc: '从 0 到 1 规划企业级多模型 Agent 平台并推动内网部署（支持飞书登录）；基于自研中台 JoyData 建设社媒舆情、HTML 报告与分级告警链路；重构多语言问卷系统并交付可运行验证版本，推动 PRD 与代码同仓协作。',
+      desc: '从 0 到 1 规划企业级多模型 Agent 平台（已由团队部署内网并支持飞书登录）；基于自研中台 JoyData 落地海外社媒官媒舆情页面；重构多语言问卷系统并推动 PRD 与代码同仓协作。',
       relatedCases: ['agent-platform', 'marketing-ai', 'survey']
     },
     {
@@ -373,7 +373,7 @@ window.PORTFOLIO_DATA = {
       company: '腾讯 PCG · 平台与内容事业群',
       role: 'AI 产品经理实习生',
       focus: 'Crevo AI 多媒体创作 SaaS（海外创作者 & 电商）',
-      desc: '负责面向海外创作者与电商卖家的多模态创作 SaaS 从 0 到 1 产品规划与研发交接。覆盖 11 个工具模块、对话式「AI 导演」、URL to Video、四维模型评测、积分订阅双轨制及转化漏斗埋点。',
+      desc: '面向海外创作者与电商卖家，参与并主导多模态创作 SaaS 从 0 到 1 规划与研发交接。覆盖 11 个工具模块、对话式「AI 导演」、URL to Video、四维模型评测与积分订阅体系。',
       relatedCases: ['crevo']
     }
   ],
@@ -384,8 +384,8 @@ window.PORTFOLIO_DATA = {
       title: 'WorkTogether',
       subtitle: '多 Agent 协同研发工作台',
       status: '原型开源',
-      desc: '针对多 Agent 讨论上下文分散、责任不清的问题，以任务为单位串联讨论、规划、人工审批、代码执行与验收修复。Web 工作台区分本地执行 Agent 与受限对话 Agent；独立验证的原生群聊版已跑通 Codex 与 DeepSeek 双向消息及只读任务交叉验收。',
-      note: '原生版与 Web 版分别验证，不将只读案例外推为任意开发任务可无人值守交付。',
+      desc: '针对多个 Agent 共享讨论却难以明确责任、上下文分散与执行不可控的问题，以任务为单位串联讨论、规划、人工审批、代码执行与验收修复。Web 工作台区分可执行代码的本地 Agent 与受限对话 Agent，分离方案审批与工具授权，并验证多 Agent 间的双向协作与只读任务交叉验收闭环。',
+      note: '保持清晰的人机审批与工具授权边界，不将只读验证外推为任意开发任务可无人值守交付。',
       href: 'https://github.com/limengzhe27-boop/workTogether',
       linkText: '查看 GitHub 仓库',
       pic: 'assets/worktogether-concept.jpg',
@@ -396,7 +396,7 @@ window.PORTFOLIO_DATA = {
       title: 'CallMe',
       subtitle: '双端本地来电安排工具',
       status: 'iOS / Android 真机验证',
-      desc: '独立完成 iOS（SwiftUI / CallKit）与 Android（Kotlin / Compose）双端实现，并在 iPhone 与小米真机上验证前后台切换、锁屏触发、铃声与系统权限链路，解决特定场景下的本地模拟来电提醒需求。',
+      desc: '面向需要自然离场的真实社交场景，独立完成 iOS（SwiftUI / CallKit）与 Android（Kotlin / Compose）双端实现，并在 iPhone 与小米真机上验证前后台切换、锁屏触发、铃声与系统权限链路。',
       note: '本地模拟来电与提醒工具，非运营商真实外呼服务。',
       href: 'https://github.com/limengzhe27-boop/CallMe',
       linkText: '查看 GitHub 仓库',
@@ -407,55 +407,22 @@ window.PORTFOLIO_DATA = {
 
   moreLabs: [
     {
-      tag: 'OPEN SOURCE SKILLS',
-      title: 'AI 产品交付 Skills（5 仓开源）',
-      status: '持续维护',
-      desc: '将市场研究、需求定义、原型转研发 PRD、Web 设计规范、公众号内容研究与 GitHub 发布检查固化为可复用 Skills，配套校验脚本与来源约束。',
-      links: [
-        { label: '产品文档', href: 'https://github.com/limengzhe27-boop/claude-product-doc-skills' },
-        { label: '原型转 PRD', href: 'https://github.com/limengzhe27-boop/prototype-to-dev-prd' },
-        { label: 'Web 设计', href: 'https://github.com/limengzhe27-boop/claude-web-design-skill' },
-        { label: '内容研究', href: 'https://github.com/limengzhe27-boop/wechat-content-skill' },
-        { label: '发布检查', href: 'https://github.com/limengzhe27-boop/github-project-publisher' }
-      ]
-    },
-    {
-      tag: 'CONTENT WORKFLOW',
+      tag: 'GEO CONTENT WORKFLOW',
       title: 'GEO Workbench',
-      status: '可运行原型',
-      desc: '面向品牌与个人 IP 的生成式引擎内容工作台，串联主体档案、关键词研究、来源约束写作、多平台适配与人工审核，附带 5 个配套 Skills。',
-      links: [{ label: 'GitHub', href: 'https://github.com/limengzhe27-boop/geo2' }]
+      status: '开源原型 · 4★',
+      desc: '面向品牌与个人 IP 的生成式引擎内容工作台，规划并搭建主体档案、关键词挖掘、来源约束主稿生成、多平台适配改写与效果监测的完整工作流。',
+      links: [{ label: '查看 GitHub 仓库', href: 'https://github.com/limengzhe27-boop/geo2' }]
     },
     {
-      tag: 'UTILITY / LIVE WEB',
-      title: 'PixelBead Studio',
-      status: '线上可体验',
-      desc: '面向手作创作者的拼豆像素图纸工具：支持本地图片导入/AI 生成（自备密钥）/手绘、Artkal 色板映射、网格编辑、材料统计与 PDF 导出。',
+      tag: 'DELIVERY SKILLS & TOOLS',
+      title: '工作提效工具与开源 AI 交付 Skills',
+      status: '开源维护',
+      desc: '围绕日常产品交付与研发协作中的真实痛点，将 MRD→PRD、原型转研发 PRD、Web 设计与发布检查沉淀为可复用开源 Skills；业余也独立上线了拼豆像素图纸工具（PixelBead Studio）等实用小工具。',
       links: [
-        { label: '在线体验', href: 'https://pixel-bead-studio-theta.vercel.app' },
-        { label: 'GitHub', href: 'https://github.com/limengzhe27-boop/PixelBead-Studio' }
+        { label: '产品文档 Skills', href: 'https://github.com/limengzhe27-boop/claude-product-doc-skills' },
+        { label: '原型转 PRD', href: 'https://github.com/limengzhe27-boop/prototype-to-dev-prd' },
+        { label: 'PixelBead 在线体验', href: 'https://pixel-bead-studio-theta.vercel.app' }
       ]
-    },
-    {
-      tag: 'AI ASSESSMENT · TEAM',
-      title: 'StudySphere / StudyHere',
-      status: '方案与验证设计',
-      desc: '团队项目。从资料学习闭环（StudyHere 16 章 PRD）收敛为「出题—追问—Rubric 评分—证据化报告—再评估」的技能考核闭环（StudySphere BRD）。',
-      links: []
-    },
-    {
-      tag: 'RAG FIXED WORKFLOW',
-      title: '校园圈',
-      status: '高保真原型',
-      desc: '开放式校园信息广场，涵盖信息流、悬赏互助状态机、闲置交易与学号认证，并以 RAG 固定流程提供带原文来源的校规检索问答。',
-      links: []
-    },
-    {
-      tag: 'AIGC WORKFLOW',
-      title: '漫想',
-      status: '线上原型',
-      desc: 'AI 小说漫画一体化创作原型，以故事种子、两段式分镜、剧情分支与滚动摘要组成稳定固定工作流。',
-      links: [{ label: '访问原型', href: 'https://manxiang.site' }]
     }
   ]
 };
